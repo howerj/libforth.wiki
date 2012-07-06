@@ -1,0 +1,4 @@
+This is a simple FORTH virtual machine, it needs a lot of work doing to it.
+To run, either type ./run.sh on the command prompt or 'make', then pipe
+the files 'large.fs' and 'escape.fs' into the executable output.
+Any feedback is welcome.
