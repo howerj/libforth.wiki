@@ -1,2 +1,6 @@
-Welcome to the c-forth wiki!
-See, 'introduction'.
+*Welcome to the c-forth wiki!*
+
+All the documentation is kept in the repository itself; README.md, MANUAL.md and TODO.md written in Markdown as well as the git commit history itself provide all you need.
+
+"https://github.com/howerj/c-forth/":https://github.com/howerj/c-forth/
+"howe.r.j.89@gmail.com":howe.r.j.89@gmail.com
