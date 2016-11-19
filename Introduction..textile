@@ -1,4 +1,4 @@
-To build the interpreter a C99 compiler and make is needed, to build@
+To build the interpreter a C99 compiler and make is needed, to build:
 
 <pre><code>make</code></pre>
 
